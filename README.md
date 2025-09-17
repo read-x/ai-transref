@@ -1,2 +1,2 @@
-# ai-transref
-一些ai翻译的资料
+# AI 翻译术语表
+- [x] Rust语言
